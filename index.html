@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Yanuar Auliya Rahman – Graphic Design Portfolio 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@800;900&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Latar bergerak & kursor -->
+  <div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- Navigasi -->
+  <header class="top">
+    <nav class="bar">
+      <a href="#home" class="logo">YANU.exe</a>
+      <ul id="menu">
+        <li><a href="#home" data-nav="home">Home</a></li>
+        <li><a href="#about" data-nav="about">About</a></li>
+        <li><a href="#experience" data-nav="experience">Experience</a></li>
+        <li><a href="#portfolio" data-nav="portfolio">Portfolio</a></li>
+        <li><a href="#contact" data-nav="contact">Contact</a></li>
+      </ul>
+      <button id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO: halaman 1 -->
+    <section id="home" class="hero">
+      <h1 class="sr">Portfolio Graphic Design – Yanuar Auliya Rahman 2026</h1>
+      <div class="hero-frame"><img class="hero-img" src="assets/hero.jpg" alt="Portfolio Graphic Design, Yanuar Auliya Rahman, 2026"></div>
+    </section>
+
+    <!-- ABOUT: halaman 2 -->
+    <section id="about" class="wrap">
+      <h2 class="sr">About</h2>
+      <div class="slide reveal">
+        <img src="assets/s2.jpg" alt="Hallo, aku Yanu – Junior Graphic Designer. Mahasiswa Psikologi semester 7 dengan pengalaman desain grafis kurang lebih 4 tahun. Skills: Adobe Photoshop, Adobe Illustrator, Figma.">
+        <a class="hot" data-b="322,650,400,685" href="https://wa.me/62895379055618" target="_blank" rel="noreferrer" aria-label="WhatsApp +62 895-3790-5561-8"></a>
+        <a class="hot" data-b="333,697,420,732" href="https://instagram.com/yanuarrahmn" target="_blank" rel="noreferrer" aria-label="Instagram @yanuarrahmn"></a>
+        <a class="hot" data-b="345,742,440,778" href="mailto:yanuarauliya12@gmail.com" aria-label="Email yanuarauliya12@gmail.com"></a>
+        <div class="wiggle" data-b="787,487,834,536" title="Adobe Photoshop"></div>
+        <div class="wiggle" data-b="771,557,819,604" title="Adobe Illustrator"></div>
+        <div class="wiggle" data-b="757,625,805,673" title="Figma"></div>
+      </div>
+      <div class="chips">
+        <a href="https://wa.me/62895379055618" target="_blank" rel="noreferrer">+62 895-3790-5561-8</a>
+        <a href="https://instagram.com/yanuarrahmn" target="_blank" rel="noreferrer">@yanuarrahmn</a>
+        <a href="mailto:yanuarauliya12@gmail.com">@yanuarauliya12@gmail.com</a>
+      </div>
+    </section>
+
+    <!-- ABOUT ME / VINYL: halaman 3 -->
+    <section class="wrap">
+      <h2 class="sr">About Me</h2>
+      <div class="slide reveal">
+        <img src="assets/s3.jpg" alt="About Me – pemutar piringan hitam dengan foto Yanuar">
+        <div class="disc-clip" data-b="367,365,841,839">
+          <div class="disc spin paused" id="disc"><div class="disc-photo"><img src="assets/vinylphoto.jpg" alt=""></div></div>
+        </div>
+        <button class="hot round" id="play" data-b="876,697,965,795" aria-label="Play"></button>
+        <button class="hot round" id="stop" data-b="988,705,1034,752" aria-label="Stop"></button>
+      </div>
+    </section>
+
+    <!-- EDUCATION & EXPERIENCE: halaman 4 -->
+    <section id="experience" class="wrap">
+      <h2 class="sr">Education &amp; Experience</h2>
+      <div class="slide reveal">
+        <img src="assets/s4.jpg" alt="Education: SMA Negeri 1 Slawi (MIPA) 2020-2023; S1 Psikologi Universitas Muhammadiyah Surakarta 2023 - Sekarang (Smt 7). Experience: Anggota Media Strategi Digital DPM F Psikologi UMS 2024 Januari; Koordinator Media Strategi Digital DPM F Psikologi UMS 2025 - 2027 Januari; Ketua Bidang PDD, Fakultaria Psikologi UMS 2025; Ketua Bidang PDD, Alumni talks Fakultas Psikologi UMS 2025 - 2027">
+      </div>
+    </section>
+
+    <!-- PORTFOLIO: halaman 5 (folder) + halaman 6-9 (karya) -->
+    <section id="portfolio" class="wrap">
+      <h2 class="sr">Portfolio</h2>
+      <div class="slide reveal">
+        <img src="assets/s5.jpg" alt="Content: 01 Social Media, 02 Print Media, 03 Others">
+        <button class="hot folder" data-cat="sm" data-b="213,375,492,608" aria-label="Buka folder Social Media"></button>
+        <button class="hot folder" data-cat="pm" data-b="532,375,790,608" aria-label="Buka folder Print Media"></button>
+        <button class="hot folder" data-cat="ot" data-b="856,375,1080,608" aria-label="Buka folder Others"></button>
+      </div>
+      <div id="gallery"><p class="hint">Klik folder untuk membuka karya.</p></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="reveal">
+        <img class="float" src="assets/avatar_wave.jpg" alt="Avatar Yanu">
+        <h2>Contact</h2>
+        <p>Yanuar Auliya Rahman · Junior Graphic Designer · 2026</p>
+        <div class="buttons">
+          <a href="https://wa.me/62895379055618" target="_blank" rel="noreferrer"><img src="assets/wa.jpg" alt="">WhatsApp</a>
+          <a href="https://instagram.com/yanuarrahmn" target="_blank" rel="noreferrer"><img src="assets/ig.jpg" alt="">@yanuarrahmn</a>
+          <a href="mailto:yanuarauliya12@gmail.com"><img src="assets/gm.jpg" alt="">@yanuarauliya12@gmail.com</a>
+        </div>
+        <a class="up" href="#home">↑ Kembali ke atas</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" hidden>
+    <button class="lb-close" aria-label="Tutup">✕</button>
+    <button class="lb-prev" aria-label="Sebelumnya">‹</button>
+    <img alt="">
+    <button class="lb-next" aria-label="Berikutnya">›</button>
+  </div>
+
+  <!-- Musik: Kiss It Better X Purple Rain (Guitar Solo) – liambrandon -->
+  <audio id="music" src="assets/music.mp3" loop preload="none"></audio>
+  <button id="musicBtn" class="music" aria-pressed="false" aria-label="Putar musik" title="Kiss It Better X Purple Rain (Guitar Solo) – liambrandon">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="musicTxt">Musik</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
